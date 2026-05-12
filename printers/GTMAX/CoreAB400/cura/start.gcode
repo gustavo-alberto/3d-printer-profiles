@@ -2,7 +2,7 @@ M204 P800 T2500
 
 G28
 M191 S115 T30
-M104 S{material_print_temperature}
+M104 S{material_initial_print_temperature}
 M140 S{material_bed_temperature}
 
 G90 ; Absolute Coordinates
@@ -26,7 +26,7 @@ M604 ; park position
 G1 Z2 F18000   ; go to park position
 
 M117 Waiting Hotend Temp...
-M109 S{material_print_temperature}
+M109 S{material_initial_print_temperature}
 
 M117 Cleaning nozzle...
 G92 E0
